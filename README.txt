@@ -39,7 +39,7 @@ FOLDER: Model_Stan_Code/
 Stan code for each model. They models differ through their 
 inclusion of interacting terms or habitat variables, as follows:
 
-File                   Habitat terms        Interactions   Functional Form of β_HE effect
+File                   Habitat terms        Interactions   Functional Form of β_HM effect
 M1_Final_Type1.stan    None                 None           Type I
 M2_Final_Type1.stan    Host v. Non-host     None           Type I
 M3_Final_Type1.stan    Host, Crop, Lagoon   None           Type I
