@@ -64,7 +64,7 @@ FOLDER: Model_Output_Summaries/
 
 Posterior summaries for each model.
 
-M1_final.csv      
+M1_Final.csv      
 M2_Final.csv      
 M3_Final.csv      
 M4_Final.csv      
