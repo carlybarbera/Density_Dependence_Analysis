@@ -1,11 +1,13 @@
 
 
 library(dplyr)
+library(rstan)
 
 
 dat20 <- read.csv("Data_For_Models.csv")
 
-setwd("./Model_Output_Files/")
+# .rds files are created by Model_Runs.R
+
 
 
 M5 <- readRDS("M5_Final.rds")
@@ -15,17 +17,17 @@ M5.3 <- readRDS("M5_Final_T3.rds")
 
 
 
-
-
-
 # The following code is to generate figure 3
 
-m5 <- read.csv("M5_Final.csv")
+m5 <- read.csv("Model_Output_Summaries/M5_Final.csv", check.names = FALSE)
+m5pred <- m5[m5[[1]] %in% paste0("m[", 1:156, "]"), ]
+stopifnot(nrow(m5pred) == nrow(dat20))
+
 m5pts <- as.data.frame(dat20$Total.Midge)
 colnames(m5pts) <- "Observation"
-m5pts$Preds <- m5[514:669,2]
-m5pts$Lower <- m5[514:669,5]
-m5pts$Upper <- m5[514:669,9]
+m5pts$Preds <- m5pred[["mean"]]
+m5pts$Lower <- m5pred[["2.50%"]]
+m5pts$Upper <- m5pred[["97.50%"]]
 m5pts <- m5pts[order(m5pts$Observation),]
 m5pts$x <- seq(1.4,218.4, by = 1.4)
 
@@ -49,7 +51,7 @@ plotCI(y = m5pts$Preds,               # plotrix plot with confidence intervals
 
 axis(2, cex.axis = 1.2)
 mtext("Trapped Midge Abundance", side=2, line=2.4, cex=1.5)
-mtext("Trap night (sorted by predicted midge abundance)", 
+mtext("Trap night (sorted by observed midge abundance)", 
       side=1, line=1.8, cex=1.5)
 
 
@@ -412,6 +414,7 @@ post5.2 <- as.data.frame(matrix(NA, nrow = length(a5.2),
 for (i in 1:nrow(post5.2)){
   for (j in 1:ncol(post5.2)){
     post5.2[i,j] <- exp(b0m.2*(1-tm1.2*(time-(tm2.2))^2) +
+                    b1m.2*s +
                     b2m.2[1]*(1-0.5+mm.2) +
                     (a5.2[i]*mod5.2$hscale[j])/
       (1+a5.2[i]*h5.2[i]*mod5.2$hscale[j]) +
@@ -465,6 +468,7 @@ post5.3 <- as.data.frame(matrix(NA, nrow = length(a5.3),
 for (i in 1:nrow(post5.3)){
   for (j in 1:ncol(post5.3)){
     post5.3[i,j] <- exp(b0m.3*(1-tm1.3*(time-(tm2.3))^2) +
+                          b1m.3*s +
                           b2m.3[1]*(1-0.5+mm.3) +
                           (a5.3[i]*mod5.3$hscale[j] ^ k5.3[i])/
                           (1+a5.3[i]*h5.3[i]*mod5.3$hscale[j]^k5.3[i]) +

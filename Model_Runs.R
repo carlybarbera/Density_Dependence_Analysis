@@ -6,7 +6,7 @@ dat20 <- read.csv("Data_For_Models.csv")
 
 
 
-M1_T1 <- stan(file = 'M1_Final_Type1.stan', 
+M1_T1 <- stan(file = 'Model_Stan_Code/M1_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -19,7 +19,7 @@ sum1.1 <- summary(M1_T1)
 sum1.1 <- sum1.1$summary
 write.csv(sum1.1, file = "M1_Final.csv")
 
-M2_T1 <- stan(file = 'M2_Final_Type1.stan', 
+M2_T1 <- stan(file = 'Model_Stan_Code/M2_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -34,7 +34,7 @@ sum2.1 <- sum2.1$summary
 write.csv(sum2.1, file = "M2_Final.csv")
 
 
-M3_T1 <- stan(file = 'M3_Final_Type1.stan', 
+M3_T1 <- stan(file = 'Model_Stan_Code/M3_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -50,7 +50,7 @@ sum3.1 <- summary(M3_T1)
 sum3.1 <- sum3.1$summary
 write.csv(sum3.1, file = "M3_Final.csv")
 
-M4_T1 <- stan(file = 'M4_Final_Type1.stan', 
+M4_T1 <- stan(file = 'Model_Stan_Code/M4_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -63,7 +63,7 @@ sum4.1 <- summary(M4_T1)
 sum4.1 <- sum4.1$summary
 write.csv(sum4.1, file = "M4_Final.csv")
 
-M5_T1 <- stan(file = 'M5_Final_Type1.stan', 
+M5_T1 <- stan(file = 'Model_Stan_Code/M5_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -78,7 +78,7 @@ sum5.1 <- sum5.1$summary
 write.csv(sum5.1, file = "M5_Final.csv")
 
 
-M6_T1 <- stan(file = 'M6_Final_Type1.stan', 
+M6_T1 <- stan(file = 'Model_Stan_Code/M6_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -94,7 +94,7 @@ sum6.1 <- summary(M6_T1)
 sum6.1 <- sum6.1$summary
 write.csv(sum6.1, file = "M6_Final.csv")
 
-M7_T1 <- stan(file = 'M7_Final_Type1.stan', 
+M7_T1 <- stan(file = 'Model_Stan_Code/M7_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -108,7 +108,7 @@ sum7.1 <- sum7.1$summary
 write.csv(sum7.1, file = "M7_Final.csv")
 
 
-M8_T1 <- stan(file = 'M8_Final_Type1.stan', 
+M8_T1 <- stan(file = 'Model_Stan_Code/M8_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -123,7 +123,7 @@ sum8.1 <- sum8.1$summary
 write.csv(sum8.1, file = "M8_Final.csv")
 
 
-M9_T1 <- stan(file = 'M9_Final_Type1.stan', 
+M9_T1 <- stan(file = 'Model_Stan_Code/M9_Final_Type1.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -140,7 +140,7 @@ sum9.1 <- sum9.1$summary
 write.csv(sum9.1, file = "M9_Final.csv")
 
 
-M10_T1 <- stan(file = 'M10_Final_Type1.stan', 
+M10_T1 <- stan(file = 'Model_Stan_Code/M10_Final_Type1.stan', 
                data = list(o = dat20$Total.Midge, 
                            RE = dat20$RETrap, 
                            s = dat20$s, h = dat20$h.scale,
@@ -153,7 +153,7 @@ sum10.1 <- summary(M10_T1)
 sum10.1 <- sum10.1$summary
 write.csv(sum10.1, file = "M10_Final.csv")
 
-M11_T1 <- stan(file = 'M11_Final_Type1.stan', 
+M11_T1 <- stan(file = 'Model_Stan_Code/M11_Final_Type1.stan', 
                data = list(o = dat20$Total.Midge, 
                            RE = dat20$RETrap, 
                            s = dat20$s, h = dat20$h.scale,
@@ -167,7 +167,7 @@ sum11.1 <- summary(M11_T1)
 sum11.1 <- sum11.1$summary
 write.csv(sum11.1, file = "M11_Final.csv")
 
-M12_T1 <- stan(file = 'M12_Final_Type1.stan', 
+M12_T1 <- stan(file = 'Model_Stan_Code/M12_Final_Type1.stan', 
                data = list(o = dat20$Total.Midge, 
                            RE = dat20$RETrap, 
                            s = dat20$s, h = dat20$h.scale,
@@ -185,7 +185,7 @@ write.csv(sum12.1, file = "M12_Final.csv")
 
 
 
-M5_T2 <- stan(file = 'M5_Final_Type2.stan', 
+M5_T2 <- stan(file = 'Model_Stan_Code/M5_Final_Type2.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,
@@ -201,7 +201,7 @@ write.csv(sum5.2, file = "M5_Final_T2.csv")
 
 
 
-M5_T3 <- stan(file = 'M5_Final_Type3.stan', 
+M5_T3 <- stan(file = 'Model_Stan_Code/M5_Final_Type3.stan', 
               data = list(o = dat20$Total.Midge, 
                           RE = dat20$RETrap, 
                           s = dat20$s, h = dat20$h.scale,

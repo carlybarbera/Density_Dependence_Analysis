@@ -17,8 +17,8 @@ m9 <-  read.csv("M9_Final.csv")
 m10 <-  read.csv("M10_Final.csv")
 m11 <-  read.csv("M11_Final.csv")
 m12 <-  read.csv("M12_Final.csv")
-m5.2 <-  read.csv("M5_Final_T2_NewPriors.csv")
-m5.3 <-  read.csv("M5_Final_T3_NewPriors.csv")
+m5.2 <-  read.csv("M5_Final_T2.csv")
+m5.3 <-  read.csv("M5_Final_T3.csv")
 #### end ####
 
 
@@ -35,8 +35,8 @@ M9 <-  readRDS("M9_Final.rds")
 M10 <-  readRDS("M10_Final.rds")
 M11 <-  readRDS("M11_Final.rds")
 M12 <-  readRDS("M12_Final.rds")
-M5.2 <-  readRDS("M5_Final_T2_NewPriors.rds")
-M5.3 <-  readRDS("M5_Final_T3_NewPriors.rds")
+M5.2 <-  readRDS("M5_Final_T2.rds")
+M5.3 <-  readRDS("M5_Final_T3.rds")
 #### end ####
 
 
