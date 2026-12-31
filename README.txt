@@ -7,7 +7,7 @@ OVERVIEW
 Repository contains model code for candidate models, the data used to run the models, 
 summary tables of each model, and code used to generate manuscript figures.
 
-
+Analysis run using Rstudio version ‘2026.5.0.218’ and rstan version ‘2.32.7’.
 ============================================================
 1. FILES
 ============================================================
